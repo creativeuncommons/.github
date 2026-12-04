@@ -1,4 +1,4 @@
-# CreativeUnCommons Software
+# Creative UnCommons
 
 **Deterministic, zero-dependency open-source AI agent infrastructure (`ZeroStack`, dual-licensed `MIT OR Apache-2.0`) and native Swift 6 Apple iOS/iPadOS engineering software (`Scanhaus` and `OmniCam`), founded and operated by J.C. Van Ocker.**
 
